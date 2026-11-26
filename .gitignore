@@ -221,3 +221,30 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific: the small behavioral/fit-result caches under
+# blockwise/data/ and cogmodel/results/ ARE tracked (see the README's
+# "What's included" note) -- only the bulk, regenerable raw-activation caches are ignored.
+blockwise/data/decodability/
+blockwise/data/ablation_historyonward_pilot/*.npz
+!blockwise/data/ablation_historyonward_pilot/*_final.npz
+blockwise/data/ablation_targets_recovery/*.npz
+!blockwise/data/ablation_targets_recovery/*_final.npz
+blockwise/cogmodel/logs/
+blockwise/cogmodel/results/episode_fit_pilot_*.json
+blockwise/logs/
+
+# The global *.log rule above (from the generic Python template) would otherwise
+# hide this small, intentionally-tracked run log next to Aim_1_H_2's decoding cache.
+!analysis/Aim_1_H_2/compute_decoding.log
+
+# Compiled Stan binaries (same name as the .stan source, no extension)
+blockwise/cogmodel/stan/model1_baseline_choice
+blockwise/cogmodel/stan/model2a_ucb1_choice
+blockwise/cogmodel/stan/model2b_wilson_choice
+blockwise/cogmodel/stan/model2c_ideal_observer_choice
+
+.venv/
+.DS_Store
+
+figures
