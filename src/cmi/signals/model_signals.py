@@ -1,4 +1,4 @@
-"""Loads a HookedTransformer and surface a A or B for multiple block experiemnt
+"""Loads a HookedTransformer and surface a A or B for multiple block experiment
 """
 
 from __future__ import annotations
